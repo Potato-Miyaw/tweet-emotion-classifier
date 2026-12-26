@@ -1,0 +1,90 @@
+{
+  "model": "logistic",
+  "seed": 42,
+  "data": {
+    "rows_in_file": 16000,
+    "texts_also_in_test": 11,
+    "texts_with_conflicting_labels": 30,
+    "extra_copies_removed": 1,
+    "rows_kept": 15928,
+    "train": 13538,
+    "dev": 2390,
+    "test": 2000
+  },
+  "settings": {
+    "max_features": 5000,
+    "max_iter": 1000
+  },
+  "history": [],
+  "training_seconds": 6.3,
+  "development": {
+    "examples": 2390,
+    "accuracy": 0.8435,
+    "macro_f1": 0.7545,
+    "f1_per_emotion": {
+      "anger": 0.8501,
+      "fear": 0.8136,
+      "joy": 0.8667,
+      "love": 0.6535,
+      "sadness": 0.8947,
+      "surprise": 0.4483
+    },
+    "confusion_matrix": [
+      [
+        258,
+        1,
+        27,
+        2,
+        35,
+        0
+      ],
+      [
+        5,
+        216,
+        42,
+        0,
+        23,
+        2
+      ],
+      [
+        3,
+        1,
+        767,
+        9,
+        20,
+        2
+      ],
+      [
+        4,
+        1,
+        79,
+        99,
+        10,
+        0
+      ],
+      [
+        13,
+        6,
+        29,
+        0,
+        650,
+        1
+      ],
+      [
+        1,
+        18,
+        24,
+        0,
+        16,
+        26
+      ]
+    ]
+  },
+  "environment": {
+    "python": "3.12.2",
+    "torch": "2.7.1+cu118",
+    "transformers": "5.0.0",
+    "scikit_learn": "1.8.0",
+    "device": "NVIDIA GeForce GTX 1650"
+  }
+}

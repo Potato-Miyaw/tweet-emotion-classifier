@@ -1,0 +1,14 @@
+{
+  "gpu": "Tesla T4",
+  "python": "3.13.18",
+  "split": [
+    "train 13538 880b9437d12d",
+    "dev 2390 1030a3b8c174",
+    "test 2000 7e464bdc312a"
+  ],
+  "torch": "2.14.1+cu130",
+  "transformers": "5.0.0",
+  "tokenizers": "0.22.2",
+  "scikit-learn": "1.6.1",
+  "numpy": "2.4.6"
+}

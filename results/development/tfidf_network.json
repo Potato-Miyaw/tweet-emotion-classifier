@@ -1,0 +1,133 @@
+{
+  "model": "tfidf_network",
+  "seed": 42,
+  "data": {
+    "rows_in_file": 16000,
+    "texts_also_in_test": 11,
+    "texts_with_conflicting_labels": 30,
+    "extra_copies_removed": 1,
+    "rows_kept": 15928,
+    "train": 13538,
+    "dev": 2390,
+    "test": 2000
+  },
+  "settings": {
+    "max_features": 5000,
+    "hidden1": 256,
+    "hidden2": 128,
+    "dropout": 0.5,
+    "epochs": 20,
+    "patience": 3,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0552,
+      "dev_accuracy": 0.8276,
+      "dev_macro_f1": 0.7866,
+      "seconds": 7.1
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.422,
+      "dev_accuracy": 0.8527,
+      "dev_macro_f1": 0.8114,
+      "seconds": 6.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2662,
+      "dev_accuracy": 0.8473,
+      "dev_macro_f1": 0.805,
+      "seconds": 6.2
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1948,
+      "dev_accuracy": 0.8519,
+      "dev_macro_f1": 0.8096,
+      "seconds": 6.2
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1448,
+      "dev_accuracy": 0.8439,
+      "dev_macro_f1": 0.8021,
+      "seconds": 6.0
+    }
+  ],
+  "training_seconds": 31.5,
+  "development": {
+    "examples": 2390,
+    "accuracy": 0.8527,
+    "macro_f1": 0.8114,
+    "f1_per_emotion": {
+      "anger": 0.8415,
+      "fear": 0.8205,
+      "joy": 0.8787,
+      "love": 0.7273,
+      "sadness": 0.8953,
+      "surprise": 0.7052
+    },
+    "confusion_matrix": [
+      [
+        276,
+        3,
+        12,
+        8,
+        23,
+        1
+      ],
+      [
+        10,
+        224,
+        17,
+        6,
+        20,
+        11
+      ],
+      [
+        15,
+        7,
+        692,
+        46,
+        31,
+        11
+      ],
+      [
+        1,
+        4,
+        32,
+        148,
+        7,
+        1
+      ],
+      [
+        30,
+        7,
+        17,
+        5,
+        637,
+        3
+      ],
+      [
+        1,
+        13,
+        3,
+        1,
+        6,
+        61
+      ]
+    ]
+  },
+  "environment": {
+    "python": "3.12.2",
+    "torch": "2.7.1+cu118",
+    "transformers": "5.0.0",
+    "scikit_learn": "1.8.0",
+    "device": "NVIDIA GeForce GTX 1650"
+  }
+}

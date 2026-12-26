@@ -1,0 +1,156 @@
+{
+  "model": "lstm",
+  "seed": 42,
+  "data": {
+    "rows_in_file": 16000,
+    "texts_also_in_test": 11,
+    "texts_with_conflicting_labels": 30,
+    "extra_copies_removed": 1,
+    "rows_kept": 15928,
+    "train": 13538,
+    "dev": 2390,
+    "test": 2000
+  },
+  "settings": {
+    "vocab_size": 10000,
+    "embedding_dim": 128,
+    "hidden_dim": 256,
+    "num_layers": 2,
+    "dropout": 0.5,
+    "epochs": 20,
+    "patience": 3,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "clip_norm": 5.0
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.3872,
+      "dev_accuracy": 0.6766,
+      "dev_macro_f1": 0.5112,
+      "seconds": 24.5
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6239,
+      "dev_accuracy": 0.8548,
+      "dev_macro_f1": 0.803,
+      "seconds": 24.3
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2792,
+      "dev_accuracy": 0.895,
+      "dev_macro_f1": 0.856,
+      "seconds": 26.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1641,
+      "dev_accuracy": 0.9033,
+      "dev_macro_f1": 0.8706,
+      "seconds": 23.6
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1201,
+      "dev_accuracy": 0.9126,
+      "dev_macro_f1": 0.8819,
+      "seconds": 22.6
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0873,
+      "dev_accuracy": 0.9184,
+      "dev_macro_f1": 0.8788,
+      "seconds": 21.9
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0706,
+      "dev_accuracy": 0.9176,
+      "dev_macro_f1": 0.8743,
+      "seconds": 22.5
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0571,
+      "dev_accuracy": 0.9067,
+      "dev_macro_f1": 0.8668,
+      "seconds": 24.7
+    }
+  ],
+  "training_seconds": 190.1,
+  "development": {
+    "examples": 2390,
+    "accuracy": 0.9126,
+    "macro_f1": 0.8819,
+    "f1_per_emotion": {
+      "anger": 0.8972,
+      "fear": 0.8995,
+      "joy": 0.926,
+      "love": 0.806,
+      "sadness": 0.9522,
+      "surprise": 0.8105
+    },
+    "confusion_matrix": [
+      [
+        288,
+        9,
+        9,
+        1,
+        16,
+        0
+      ],
+      [
+        9,
+        273,
+        3,
+        1,
+        2,
+        0
+      ],
+      [
+        7,
+        5,
+        738,
+        44,
+        5,
+        3
+      ],
+      [
+        0,
+        0,
+        28,
+        162,
+        1,
+        2
+      ],
+      [
+        14,
+        15,
+        11,
+        0,
+        658,
+        1
+      ],
+      [
+        1,
+        17,
+        3,
+        1,
+        1,
+        62
+      ]
+    ]
+  },
+  "environment": {
+    "python": "3.12.2",
+    "torch": "2.7.1+cu118",
+    "transformers": "5.0.0",
+    "scikit_learn": "1.8.0",
+    "device": "NVIDIA GeForce GTX 1650"
+  }
+}

@@ -1,0 +1,28 @@
+# Data and trained models stay local (see README)
+data/*
+!data/README.md
+models/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Experiment logs and local settings
+wandb/
+logs/
+*.log
+.env
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Files passed to and from Google Colab
+*.zip

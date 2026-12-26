@@ -1,0 +1,127 @@
+{
+  "model": "distilbert",
+  "seed": 42,
+  "data": {
+    "rows_in_file": 16000,
+    "texts_also_in_test": 11,
+    "texts_with_conflicting_labels": 30,
+    "extra_copies_removed": 1,
+    "rows_kept": 15928,
+    "train": 13538,
+    "dev": 2390,
+    "test": 2000
+  },
+  "settings": {
+    "pretrained": "distilbert-base-uncased",
+    "max_length": 128,
+    "epochs": 4,
+    "patience": 2,
+    "batch_size": 32,
+    "part_size": 32,
+    "learning_rate": 5e-05,
+    "weight_decay": 0.01,
+    "warmup_steps": 200,
+    "clip_norm": 1.0
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6719,
+      "dev_accuracy": 0.9268,
+      "dev_macro_f1": 0.8929,
+      "seconds": 23.8
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1498,
+      "dev_accuracy": 0.9448,
+      "dev_macro_f1": 0.9064,
+      "seconds": 22.9
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0942,
+      "dev_accuracy": 0.9377,
+      "dev_macro_f1": 0.9068,
+      "seconds": 23.3
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.06,
+      "dev_accuracy": 0.9423,
+      "dev_macro_f1": 0.9116,
+      "seconds": 23.5
+    }
+  ],
+  "training_seconds": 93.5,
+  "development": {
+    "examples": 2390,
+    "accuracy": 0.9423,
+    "macro_f1": 0.9116,
+    "f1_per_emotion": {
+      "anger": 0.9469,
+      "fear": 0.918,
+      "joy": 0.9533,
+      "love": 0.8607,
+      "sadness": 0.9763,
+      "surprise": 0.8144
+    },
+    "confusion_matrix": [
+      [
+        312,
+        3,
+        1,
+        0,
+        7,
+        0
+      ],
+      [
+        8,
+        263,
+        1,
+        0,
+        6,
+        10
+      ],
+      [
+        4,
+        2,
+        755,
+        36,
+        1,
+        4
+      ],
+      [
+        0,
+        0,
+        19,
+        173,
+        1,
+        0
+      ],
+      [
+        12,
+        4,
+        2,
+        0,
+        681,
+        0
+      ],
+      [
+        0,
+        13,
+        4,
+        0,
+        0,
+        68
+      ]
+    ]
+  },
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.0.0",
+    "scikit_learn": "1.6.1",
+    "device": "Tesla T4"
+  }
+}

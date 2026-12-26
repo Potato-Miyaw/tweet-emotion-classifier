@@ -1,0 +1,127 @@
+{
+  "model": "roberta",
+  "seed": 42,
+  "data": {
+    "rows_in_file": 16000,
+    "texts_also_in_test": 11,
+    "texts_with_conflicting_labels": 30,
+    "extra_copies_removed": 1,
+    "rows_kept": 15928,
+    "train": 13538,
+    "dev": 2390,
+    "test": 2000
+  },
+  "settings": {
+    "pretrained": "cardiffnlp/twitter-roberta-base-emotion",
+    "max_length": 128,
+    "epochs": 4,
+    "patience": 2,
+    "batch_size": 32,
+    "part_size": 32,
+    "learning_rate": 5e-05,
+    "weight_decay": 0.01,
+    "warmup_steps": 200,
+    "clip_norm": 1.0
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5829,
+      "dev_accuracy": 0.9226,
+      "dev_macro_f1": 0.8838,
+      "seconds": 48.9
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1775,
+      "dev_accuracy": 0.9335,
+      "dev_macro_f1": 0.8987,
+      "seconds": 46.2
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1112,
+      "dev_accuracy": 0.9301,
+      "dev_macro_f1": 0.8911,
+      "seconds": 45.9
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0794,
+      "dev_accuracy": 0.9347,
+      "dev_macro_f1": 0.8993,
+      "seconds": 45.9
+    }
+  ],
+  "training_seconds": 186.9,
+  "development": {
+    "examples": 2390,
+    "accuracy": 0.9347,
+    "macro_f1": 0.8993,
+    "f1_per_emotion": {
+      "anger": 0.9399,
+      "fear": 0.9056,
+      "joy": 0.9508,
+      "love": 0.8316,
+      "sadness": 0.9704,
+      "surprise": 0.7976
+    },
+    "confusion_matrix": [
+      [
+        313,
+        4,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        11,
+        259,
+        0,
+        0,
+        6,
+        12
+      ],
+      [
+        2,
+        3,
+        764,
+        29,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        33,
+        158,
+        1,
+        0
+      ],
+      [
+        17,
+        3,
+        4,
+        0,
+        673,
+        2
+      ],
+      [
+        0,
+        14,
+        4,
+        0,
+        0,
+        67
+      ]
+    ]
+  },
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.0.0",
+    "scikit_learn": "1.6.1",
+    "device": "Tesla T4"
+  }
+}
