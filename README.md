@@ -1,5 +1,7 @@
 # Tweet emotion classifier
 
+[![Tests](https://github.com/Potato-Miyaw/tweet-emotion-classifier/actions/workflows/tests.yml/badge.svg)](https://github.com/Potato-Miyaw/tweet-emotion-classifier/actions/workflows/tests.yml)
+
 This project reads a short English tweet and predicts one of six emotions: anger, fear, joy, love, sadness or surprise. It compares five models, from a simple word-count baseline to two fine-tuned transformers.
 
 The best test result is 93.40% accuracy and 0.8970 macro F1, from a RoBERTa model that was already trained on tweets.
@@ -133,7 +135,7 @@ The notebook uses the same `emotion` package and checks that the split is identi
 python -m pytest
 ```
 
-There are 25 tests, for the cleaning, the split, saving and loading each kind of model, and the commands. They use small made-up data and don't download anything. There is also a GitHub Actions workflow to run them on each push, but it has not run on GitHub yet.
+There are 25 tests, for the cleaning, the split, saving and loading each kind of model, and the commands. They use small made-up data and don't download anything. GitHub Actions also runs them on each push.
 
 ## What changed since the course version
 
